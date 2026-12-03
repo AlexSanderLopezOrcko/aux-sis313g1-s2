@@ -1,10 +1,20 @@
-# DISEÑO Y PROGRAMACIÓN GRÁFICA G1
+<p align="center">
+  <img src="assets/logo-uatf.png" width="110" alt="UATF">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logo-carrera.jpg" width="110" alt="Ingeniería de Sistemas">
+</p>
 
-Bienvenido/a al repositorio de la auxiliatura de la materia **SIS-313**.  
-**DOCENTE:** Ing. Choque Matos Javier  
-**AUXILIAR:** Univ. Alex Sander Lopez Orcko  
-**GESTIÓN:** II/2026  
-**GRUPO:** G1
+<h1 align="center">DISEÑO Y PROGRAMACIÓN GRÁFICA G1</h1>
+
+<p align="center">
+  Universidad Autónoma “Tomás Frías” · Ingeniería de Sistemas<br>
+  <b>SIS-313</b> · <b>GESTIÓN:</b> II/2026 · <b>GRUPO:</b> G1
+</p>
+
+<p align="center">
+  <b>DOCENTE:</b> Ing. Choque Matos Javier<br>
+  <b>AUXILIAR:</b> Univ. Alex Sander Lopez Orcko
+</p>
 
 > **Semestre concluido.** El material y las calificaciones de la gestión II/2026 quedan publicados en este repositorio.
 
