@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica N2</title>
+</head>
+<body>
+  <table border="1" width="100%">
+    <tr>
+      <td rowspan="2" align="center"><img src="logo1.png" width="80" alt="Logo UATF"></td>
+      <td colspan="4" align="center">
+        <h1>UNIVERSIDAD AUTÓNOMA “TOMÁS FRÍAS”</h1>
+        <h2>INGENIERÍA DE SISTEMAS</h2>
+      </td>
+      <td rowspan="2" align="center"><img src="logo2.jpg" width="80" alt="Logo carrera"></td>
+    </tr>
+    <tr>
+      <td colspan="4"></td>
+    </tr>
+    <tr>
+      <td>ESTUDIANTE:</td>
+      <td colspan="5">Univ. Alex Sander Lopez Orcko</td>
+    </tr>
+    <tr>
+      <td>DOCENTE:</td>
+      <td>Ing. Choque Matos Javier</td>
+      <td>MATERIA:</td>
+      <td>SIS-313 G1</td>
+      <td colspan="2" align="center">PRÁCTICA N. 2</td>
+    </tr>
+    <tr>
+      <td>AUXILIAR:</td>
+      <td>Univ. Alex Sander Lopez Orcko</td>
+      <td>FECHA:</td>
+      <td>17/09/2026</td>
+      <td colspan="2"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="center"><h3>PRÁCTICA N2 – GIT, GITHUB Y HTML</h3></td>
+    </tr>
+  </table>
+
+  <h3>1. ¿Qué es Git y cuál es su función principal dentro de un proyecto de desarrollo?</h3>
+  <p>Respuesta: Git es un sistema de control de versiones distribuido. Su función principal es registrar los cambios que se hacen en los archivos de un proyecto, de modo que se pueda volver a versiones anteriores, comparar cambios y trabajar en equipo sin perder el trabajo de nadie.</p>
+
+  <h3>2. ¿Cuál es la diferencia entre Git y GitHub y qué función cumple cada uno?</h3>
+  <p>Respuesta: Git es la herramienta que se instala en la computadora y controla las versiones del código de forma local. GitHub es un servicio en la nube que aloja repositorios de Git, permite compartirlos, trabajar en colaboración y publicar páginas web con GitHub Pages.</p>
+
+  <h3>3. ¿Qué pasos se deben seguir en Git para guardar los cambios realizados en un proyecto y crear un commit?</h3>
+  <p>Respuesta:</p>
+  <ol>
+    <li><b>git status</b>: muestra los archivos modificados.</li>
+    <li><b>git add .</b>: pasa los cambios al área de preparación (staging).</li>
+    <li><b>git commit -m "mensaje"</b>: guarda los cambios en el historial con un mensaje descriptivo.</li>
+  </ol>
+
+  <h3>4. ¿Qué comandos se utilizan para conectar un repositorio local con un repositorio de GitHub y posteriormente subir los cambios? Explique brevemente la función de cada uno.</h3>
+  <p>Respuesta:</p>
+  <ul>
+    <li><b>git remote add origin URL</b>: conecta el repositorio local con el repositorio remoto de GitHub.</li>
+    <li><b>git branch -M main</b>: define main como rama principal.</li>
+    <li><b>git push -u origin main</b>: sube los commits al repositorio remoto y deja configurada la rama.</li>
+    <li><b>git push</b>: en los envíos siguientes, sube los nuevos commits.</li>
+  </ul>
+
+  <h3>5. ¿Qué es una rama (branch) en Git y en qué situaciones puede ser útil trabajar con una rama diferente a main?</h3>
+  <p>Respuesta: Una rama es una línea de desarrollo independiente dentro del repositorio. Es útil para desarrollar una nueva funcionalidad, corregir un error o hacer pruebas sin afectar la versión estable que está en main, y para que varias personas trabajen en paralelo.</p>
+
+  <h3>6. Explique el proceso para crear una nueva rama, realizar cambios en ella y posteriormente subir esa rama a un repositorio de GitHub.</h3>
+  <p>Respuesta:</p>
+  <ol>
+    <li><b>git checkout -b nombre-rama</b>: crea la rama y cambia a ella.</li>
+    <li>Se realizan los cambios en los archivos.</li>
+    <li><b>git add .</b> y <b>git commit -m "mensaje"</b>: guardan los cambios en la rama.</li>
+    <li><b>git push origin nombre-rama</b>: sube la rama a GitHub.</li>
+  </ol>
+
+  <h3>7. ¿Qué es un conflicto en Git y qué pasos se deben seguir para resolverlo antes de combinar los cambios de una rama con main?</h3>
+  <p>Respuesta: Un conflicto aparece cuando dos ramas modifican la misma parte de un archivo y Git no puede decidir qué cambio conservar. Para resolverlo:</p>
+  <ol>
+    <li>Ejecutar <b>git merge nombre-rama</b> estando en main; Git marca los archivos en conflicto.</li>
+    <li>Abrir los archivos y elegir qué cambios se conservan, eliminando las marcas <b>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</b>, <b>=======</b> y <b>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</b>.</li>
+    <li><b>git add archivo</b> para marcar el conflicto como resuelto.</li>
+    <li><b>git commit</b> para finalizar la combinación.</li>
+  </ol>
+
+  <h2>MI HORARIO</h2>
+  <p>Este es mi horario de la gestión 2026 semestre 2</p>
+  <ul>
+    <li><a href="horario_materias.html">HORARIO DE MATERIAS</a></li>
+    <li><a href="horario_auxiliatura.html">HORARIO DE AUXILIATURA</a></li>
+  </ul>
+</body>
+</html>
