@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 3</title>
+</head>
+<body>
+  <h1>PRÁCTICA 3 - JAVASCRIPT</h1>
+
+  <h2>Preguntas teóricas</h2>
+
+  <h3>1) Formas de conectar un archivo HTML con JavaScript</h3>
+  <p>Existen dos formas principales:</p>
+  <p><b>a) JavaScript interno:</b> el código se escribe dentro del propio HTML, entre las etiquetas script.</p>
+  <pre>&lt;script&gt;
+  console.log("Hola mundo");
+&lt;/script&gt;</pre>
+  <p><b>b) JavaScript externo:</b> el código se escribe en un archivo .js aparte y se enlaza con el atributo src. Es la forma más recomendada porque mantiene el código ordenado.</p>
+  <pre>&lt;script src="script.js"&gt;&lt;/script&gt;</pre>
+
+  <h3>2) Cómo visualizar los resultados de JavaScript en la consola del navegador</h3>
+  <ol>
+    <li>Abrir la página en el navegador.</li>
+    <li>Presionar la tecla F12 o hacer clic derecho y elegir Inspeccionar.</li>
+    <li>Ir a la pestaña Consola (Console).</li>
+    <li>Los resultados escritos con console.log() aparecen en la consola; los errores se muestran en rojo.</li>
+    <li>Si no aparece nada, recargar la página con F5.</li>
+  </ol>
+
+  <h3>3) Variables en JavaScript: var, let y const</h3>
+  <p>Una variable es un espacio de memoria con un nombre donde se guarda un valor que el programa puede usar.</p>
+  <ul>
+    <li><b>var:</b> tiene alcance de función, se puede redeclarar y se eleva (hoisting).</li>
+    <li><b>let:</b> tiene alcance de bloque y su valor puede cambiar.</li>
+    <li><b>const:</b> tiene alcance de bloque y su valor no puede reasignarse.</li>
+  </ul>
+  <pre>var a = 1;
+let b = 2;
+const c = 3;</pre>
+  <p>La forma que ya no se recomienda utilizar es <b>var</b>, porque su alcance de función y su hoisting generan errores difíciles de detectar; hoy se usa let o const.</p>
+
+  <h2>Ejercicios de programación</h2>
+  <p>Los ejercicios 4 al 10 se resuelven en script.js. Abrir la consola del navegador para ver los resultados.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
