@@ -1,0 +1,355 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #e0e0e0;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+.titulo {
+  margin: 50px 0 0;
+  text-align: center;
+  font-size: 2rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.linea {
+  width: 80px;
+  height: 5px;
+  margin: 20px auto 0;
+  background: #0057a8;
+  border-radius: 3px;
+}
+
+.principal {
+  margin: 50px;
+  padding: 0 50px 50px;
+}
+
+.datos small {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.datos span {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.principal h2 {
+  margin: 40px 0 16px;
+  font-size: 1.1rem;
+}
+
+.niveles a,
+.volver {
+  display: block;
+  padding: 8px 0;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #fff;
+  color: #111;
+}
+
+.niveles a:hover,
+.volver:hover {
+  background: #1976d2;
+  color: #fff;
+}
+
+.contenedor {
+  margin: 50px;
+  padding: 50px;
+  height: 420px;
+  background: #fff;
+  gap: 20px;
+}
+
+.rojo {
+  background: red;
+}
+
+.amarillo {
+  background: yellow;
+}
+
+.verde {
+  background: green;
+}
+
+.volver {
+  width: 300px;
+  margin: 0 auto 50px;
+  padding: 10px 0;
+}
+
+.datos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "nombre ci"
+    "ru materia"
+    "sigla .";
+  row-gap: 14px;
+  padding: 36px;
+  background: #fff;
+  border-left: 5px solid #0057a8;
+  border-radius: 8px;
+}
+
+.datos .nombre {
+  grid-area: nombre;
+}
+
+.datos .ci {
+  grid-area: ci;
+}
+
+.datos .ru {
+  grid-area: ru;
+}
+
+.datos .materia {
+  grid-area: materia;
+}
+
+.datos .sigla {
+  grid-area: sigla;
+}
+
+.niveles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 24px 20px;
+  padding: 0 28px;
+}
+
+.contenedor {
+  display: grid;
+}
+
+.caja {
+  border-radius: 8px;
+}
+
+.nivel1 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.nivel2 {
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.nivel3 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.nivel3 .rojo {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.nivel3 .amarillo {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+.nivel3 .verde {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+.nivel4 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+}
+
+.nivel4 .rojo {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.nivel4 .amarillo {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+.nivel4 .verde {
+  grid-column-start: 3;
+  grid-column-end: 4;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+.nivel5 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.nivel5 .rojo {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+
+.nivel5 .amarillo {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.nivel5 .verde {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+.nivel6 {
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.nivel6 .rojo {
+  grid-column-start: 2;
+  grid-column-end: 5;
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.nivel6 .amarillo {
+  grid-column-start: 2;
+  grid-column-end: 5;
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+
+.nivel6 .verde {
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 1;
+  grid-row-end: 4;
+}
+
+.nivel7 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.nivel7 .rojo {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+
+.nivel7 .amarillo {
+  grid-column-start: 3;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 3;
+}
+
+.nivel7 .verde {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  grid-row-start: 3;
+  grid-row-end: 4;
+}
+
+.nivel8 {
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "rojo amarillo"
+    "rojo verde";
+}
+
+.nivel9 {
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 1fr 2fr;
+  grid-template-areas:
+    "rojo rojo"
+    "amarillo verde";
+}
+
+.nivel10 {
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 1fr 1fr;
+}
+
+.nivel10 .rojo {
+  grid-column: span 6;
+}
+
+.nivel10 .amarillo {
+  grid-column: span 6;
+}
+
+.nivel10 .verde {
+  grid-column: span 12;
+}
+
+.nivel11 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "rojo rojo verde"
+    "amarillo amarillo verde";
+}
+
+.nivel12 {
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr 0.23fr;
+  grid-template-areas:
+    "rojo rojo rojo verde"
+    "amarillo amarillo amarillo amarillo";
+}
+
+.nivel8 .rojo,
+.nivel9 .rojo,
+.nivel11 .rojo,
+.nivel12 .rojo {
+  grid-area: rojo;
+}
+
+.nivel8 .amarillo,
+.nivel9 .amarillo,
+.nivel11 .amarillo,
+.nivel12 .amarillo {
+  grid-area: amarillo;
+}
+
+.nivel8 .verde,
+.nivel9 .verde,
+.nivel11 .verde,
+.nivel12 .verde {
+  grid-area: verde;
+}
