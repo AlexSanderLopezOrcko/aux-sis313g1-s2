@@ -1,0 +1,15 @@
+body {
+  margin: 8px;
+  font-family: "Times New Roman", serif;
+}
+
+hr {
+  border: 0;
+  border-top: 3px solid #aaa;
+}
+
+#imagen {
+  display: block;
+  width: 260px;
+  height: 260px;
+}

@@ -1,0 +1,7 @@
+[
+  { "pais": "Bolivia", "gasolina": 3.74, "diesel": 3.72, "gnv": 1.66 },
+  { "pais": "Argentina", "gasolina": 1.12, "diesel": 1.08, "gnv": 0.35 },
+  { "pais": "Brasil", "gasolina": 1.25, "diesel": 1.1, "gnv": 0.75 },
+  { "pais": "Chile", "gasolina": 1.45, "diesel": 1.28, "gnv": 0.8 },
+  { "pais": "Perú", "gasolina": 1.38, "diesel": 1.3, "gnv": 0.45 }
+]

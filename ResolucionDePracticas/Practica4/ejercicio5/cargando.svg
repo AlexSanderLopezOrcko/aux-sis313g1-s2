@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -120 240 240" width="260" height="260">
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.15" transform="rotate(0)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.23" transform="rotate(30)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.30" transform="rotate(60)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.38" transform="rotate(90)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.46" transform="rotate(120)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.54" transform="rotate(150)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.61" transform="rotate(180)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.69" transform="rotate(210)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.77" transform="rotate(240)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.85" transform="rotate(270)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="0.92" transform="rotate(300)"/>
+  <rect x="-6" y="-100" width="12" height="40" rx="6" fill="#000" opacity="1.00" transform="rotate(330)"/>
+</svg>
