@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 1</title>
+</head>
+<body>
+  <table border="1" width="100%">
+    <tr>
+      <td colspan="2" align="center">
+        <h1>UNIVERSIDAD AUTÓNOMA “TOMÁS FRÍAS”</h1>
+        <h2>INGENIERÍA DE SISTEMAS</h2>
+      </td>
+    </tr>
+    <tr>
+      <td>ESTUDIANTE:</td>
+      <td>Univ. Alex Sander Lopez Orcko</td>
+    </tr>
+    <tr>
+      <td>DOCENTE:</td>
+      <td>Ing. Choque Matos Javier &nbsp; MATERIA: SIS-313 G1</td>
+    </tr>
+    <tr>
+      <td>AUXILIAR:</td>
+      <td>Univ. Alex Sander Lopez Orcko &nbsp; FECHA: 17/09/2026 &nbsp; PRÁCTICA N. 1</td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><h3>PRÁCTICA N1 – GIT y GITHUB</h3></td>
+    </tr>
+    <tr>
+      <td>NOMBRE DE USUARIO EN GITHUB:</td>
+      <td>alexsanderlopezorcko</td>
+    </tr>
+  </table>
+
+  <h3>1) Explicar paso a paso el registro de una cuenta en GitHub.</h3>
+  <ol>
+    <li>Ingresar a <b>https://github.com</b> y pulsar <b>Sign up</b>.</li>
+    <li>Escribir el correo electrónico, la contraseña y el nombre de usuario.</li>
+    <li>Elegir las preferencias de correo y resolver la verificación (puzzle).</li>
+    <li>Pulsar <b>Create account</b>.</li>
+    <li>Ingresar el código que llega al correo para verificar la cuenta.</li>
+    <li>Opcional: responder el cuestionario de personalización y elegir el plan Free.</li>
+    <li>Iniciar sesión y completar el perfil.</li>
+  </ol>
+
+  <h3>2) Explicar paso a paso la creación de un repositorio en GitHub para la auxiliatura de la materia, con el nombre aux-sis313g1-i26-APELLIDOS_NOMBRES.</h3>
+  <ol>
+    <li>Con la sesión iniciada, pulsar <b>+</b> y luego <b>New repository</b>.</li>
+    <li>En <b>Owner</b> dejar la cuenta propia.</li>
+    <li>En <b>Repository name</b> escribir <b>aux-sis313g1-i26-LOPEZ_ORCKO_ALEX_SANDER</b>.</li>
+    <li>Escribir una descripción opcional y elegir la visibilidad <b>Public</b>.</li>
+    <li>Opcional: marcar <b>Add a README file</b>, un .gitignore o una licencia.</li>
+    <li>Pulsar <b>Create repository</b>.</li>
+  </ol>
+
+  <h3>3) Explicar paso a paso la secuencia de comandos para subir cambios al repositorio, empezando desde la clonación del repositorio creado en la pregunta 2.</h3>
+  <ol>
+    <li><b>git config --global user.name "Nombre Apellido"</b> y <b>git config --global user.email "correo@ejemplo.com"</b>: se ejecutan una sola vez para identificar al autor de los commits.</li>
+    <li><b>git clone https://github.com/USUARIO/aux-sis313g1-i26-LOPEZ_ORCKO_ALEX_SANDER.git</b>: copia el repositorio a la computadora.</li>
+    <li><b>cd aux-sis313g1-i26-LOPEZ_ORCKO_ALEX_SANDER</b>: entra a la carpeta del repositorio.</li>
+    <li>Crear o modificar los archivos del proyecto.</li>
+    <li><b>git status</b>: muestra los archivos modificados.</li>
+    <li><b>git add .</b>: prepara todos los cambios para el commit.</li>
+    <li><b>git commit -m "mensaje descriptivo"</b>: guarda los cambios con un mensaje.</li>
+    <li><b>git push origin main</b>: sube los commits a GitHub. Puede pedir autenticación con un token o en el navegador.</li>
+  </ol>
+
+  <h3>4) Explicar paso a paso cómo realizar el deploy de una página web utilizando GitHub Pages.</h3>
+  <ol>
+    <li>Tener un archivo <b>index.html</b> en la raíz del repositorio y subirlo con <b>git push</b>.</li>
+    <li>En el repositorio, entrar a <b>Settings</b> y luego a <b>Pages</b>.</li>
+    <li>En <b>Build and deployment</b>, elegir <b>Source: Deploy from a branch</b>.</li>
+    <li>En <b>Branch</b> elegir <b>main</b> y la carpeta <b>/ (root)</b>, y pulsar <b>Save</b>.</li>
+    <li>Esperar el despliegue en la pestaña <b>Actions</b>.</li>
+    <li>Abrir la dirección <b>https://USUARIO.github.io/NOMBRE-REPO/</b> para ver la página publicada.</li>
+  </ol>
+</body>
+</html>
